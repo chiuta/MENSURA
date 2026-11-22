@@ -4,7 +4,7 @@
 
 **The most objective possible measurement of intelligences: IQ, EQ, CQ, RQ and related functions.**
 
-Version: 1.6.0 · Last updated: 3 November 2026
+Version: 1.6.0 · Last updated: 2026-11-22
 
 ## What it is
 

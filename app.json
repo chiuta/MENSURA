@@ -3,7 +3,7 @@
   "slug": "mensura",
   "name": "MENSURA",
   "version": "1.6.11",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "MENSURA — offline, single-file, trade-free app for measuring IQ, EQ, CQ, RQ and other quotients as objectively as possible. 8 languages, no tracking.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
   "storageKeys": [
     "mensura.v1"
   ],
-  "sizeBytes": 872133,
-  "sha256": "d69dc5125a30467d995568a1438e9edd1abec6eed5a5a168376c4b42af967288",
+  "sizeBytes": 872193,
+  "sha256": "c7a1fdb9c44abbb90f25f65e64632f1b79453ed2b80e65c86ecb22698945c610",
   "csp": {
     "present": true,
     "directives": {
@@ -31,7 +31,8 @@
       "form-action": "'none'",
       "object-src": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
