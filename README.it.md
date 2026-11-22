@@ -4,7 +4,7 @@
 
 **La misura più oggettiva possibile delle intelligenze: QI, EQ, CQ, QR e funzioni affini.**
 
-Versione: 1.6.0 · Ultimo aggiornamento: 3 novembre 2026
+Versione: 1.6.0 · Ultimo aggiornamento: 2026-11-22
 
 ## Che cos'è
 

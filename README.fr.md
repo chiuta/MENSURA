@@ -4,7 +4,7 @@
 
 **La mesure la plus objective possible des intelligences : QI, EQ, CQ, QR et fonctions apparentées.**
 
-Version : 1.6.0 · Dernière mise à jour : 3 novembre 2026
+Version : 1.6.0 · Dernière mise à jour : 2026-11-22
 
 ## De quoi s'agit-il
 

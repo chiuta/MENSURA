@@ -4,7 +4,7 @@
 
 **Cea mai obiectivă măsurare posibilă a inteligențelor: IQ, EQ, CQ, RQ și funcții înrudite.**
 
-Versiune: 1.6.0 · Ultima actualizare: 3 noiembrie 2026
+Versiune: 1.6.0 · Ultima actualizare: 2026-11-22
 
 ## Ce este
 
