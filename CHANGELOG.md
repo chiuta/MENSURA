@@ -2,6 +2,10 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ.
 
+## 1.6.12 — 2026-11-29
+
+- Text de prudență (doar text, 8 limbi, șase asistate de AI): în rezultate, în fereastra de rezultat și în „Metodă”, un avertisment că un scor sau un indice compozit unic nu este un diagnostic, are eroare de măsură, normele sunt provizorii și deciziile medicale/școlare/profesionale cer un specialist. Nicio modificare de calcul.
+
 ## 1.6.11 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
