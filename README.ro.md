@@ -20,4 +20,4 @@ Instrument educațional și de cercetare, nu de diagnostic: nu înlocuiește o e
 
 ## Licență
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Independentă: neafiliată vreunui editor de teste.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Independentă: neafiliată vreunui editor de teste.

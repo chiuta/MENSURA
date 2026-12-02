@@ -20,6 +20,6 @@ Bildungs- und Forschungswerkzeug, kein Diagnoseinstrument: ersetzt keine standar
 
 ## Lizenz
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Unabhängig: keinem Testverlag angeschlossen.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Unabhängig: keinem Testverlag angeschlossen.
 
 <!-- traducere: de=automat -->

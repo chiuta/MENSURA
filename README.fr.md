@@ -20,6 +20,6 @@ Outil éducatif et de recherche, non diagnostique : il ne remplace pas une éval
 
 ## Licence
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Indépendante : non affiliée à un éditeur de tests.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Indépendante : non affiliée à un éditeur de tests.
 
 <!-- traducere: fr=automat -->

@@ -20,4 +20,4 @@ Educational and research tool, not a diagnostic instrument: it does not replace 
 
 ## License
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Independent: not affiliated with any test publisher.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Independent: not affiliated with any test publisher.
