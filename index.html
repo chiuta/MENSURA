@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro" data-fff-hash="c007c899fac2de135248e09db236e887dd0261e9ec042fd2ea508574b5243f1a">
+<html lang="ro" data-fff-hash="626cb24c72de36efb25edb350003b014b51e9751cdf8b4cbbdd0473dfa692efa">
 <head>
 <meta charset="utf-8">
 <!--fff:kit:start v=1 modules=core,store,dialog,exit,view,a11y,share,ux,label,bundle,qr,p2p,sync,history,bridge-->
@@ -7968,7 +7968,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="theme-color" content="#07060f">
 <meta name="application-version" content="1.6.12">
 <meta name="last-updated" content="2026-11-30">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'sha256-4Qg4h1W6fRfyUkGps9RdmcnrU/OqAmjD9KFrIGB5khw=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-vMEeuh8M8Aa0McVM2lucnmN3u8t+JcJj2Ni7YXtpgKw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-ufkIzmcq0+oay8X+4itOkcE+7XA/BiYQTGkpNaAxeyw=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-zEs7KzOadqp29WcBPzbE2GmgH+5RQCs1f9bgQRa0r4E=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'sha256-4Qg4h1W6fRfyUkGps9RdmcnrU/OqAmjD9KFrIGB5khw=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-vMEeuh8M8Aa0McVM2lucnmN3u8t+JcJj2Ni7YXtpgKw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-ufkIzmcq0+oay8X+4itOkcE+7XA/BiYQTGkpNaAxeyw=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-W4PajigJAedxvCsUIFqXMcud+VQ3yoZWCtCkqniQcTw=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="color-scheme" content="dark light">
 <title>MENSURA</title>
 <meta name="description" content="MENSURA — offline, single-file, trade-free app for measuring IQ, EQ, CQ, RQ and other quotients as objectively as possible. 8 languages, no tracking.">
@@ -9027,6 +9027,16 @@ pt:{r_prov:"As normas são PROVISÓRIAS (estimativas minhas, não calibradas em 
 de:{r_prov:"Die Normen sind VORLÄUFIG (meine eigenen Schätzungen, an keiner Stichprobe kalibriert). Die Indizes sind Richtwerte, keine Diagnosen."},
 hu:{r_prov:"A normák ELŐZETESEK (saját becsléseim, egyetlen mintán sem kalibráltak). Az indexek tájékoztató jellegűek, nem diagnosztikusak."}};
 for(const l in X6)Object.assign(I18N[l],X6[l]);
+const XDISCTOP={
+ro:{disc_top:"Divertisment și autoexplorare, nu evaluare psihologică. Testele IQ, EQ, CQ etc. de aici NU sunt validate psihometric (fără normare pe eșantion, fără fidelitate/validitate demonstrate): scorurile nu sunt un IQ „oficial” și nu trebuie folosite pentru decizii de școală, angajare, diagnostic sau tratament. Pentru o evaluare reală, adresează-te unui psiholog autorizat."},
+en:{disc_top:"Entertainment and self-exploration, not a psychological assessment. The IQ, EQ, CQ and other tests here are NOT psychometrically validated (no norming on a sample, no demonstrated reliability or validity): scores are not an “official” IQ and must not be used for school, hiring, diagnostic or treatment decisions. For a real assessment, see a licensed psychologist."},
+fr:{disc_top:"Divertissement et exploration de soi, pas une évaluation psychologique. Les tests de QI, QE, QC, etc. ne sont PAS validés psychométriquement (pas d'étalonnage sur un échantillon, ni fidélité ni validité démontrées) : les scores ne sont pas un QI « officiel » et ne doivent pas servir à des décisions scolaires, d'embauche, de diagnostic ou de traitement. Pour une vraie évaluation, consultez un psychologue agréé."},
+it:{disc_top:"Intrattenimento e autoesplorazione, non una valutazione psicologica. I test di QI, QE, QC ecc. qui presenti NON sono validati psicometricamente (nessuna standardizzazione su campione, nessuna affidabilità o validità dimostrata): i punteggi non sono un QI «ufficiale» e non vanno usati per decisioni scolastiche, di assunzione, diagnostiche o terapeutiche. Per una valutazione reale rivolgiti a uno psicologo abilitato."},
+es:{disc_top:"Entretenimiento y autoexploración, no una evaluación psicológica. Las pruebas de CI, IE, CC, etc. de aquí NO están validadas psicométricamente (sin baremación en una muestra, sin fiabilidad ni validez demostradas): las puntuaciones no son un CI «oficial» y no deben usarse para decisiones escolares, de contratación, diagnósticas o de tratamiento. Para una evaluación real, acude a un psicólogo colegiado."},
+pt:{disc_top:"Entretenimento e autoexploração, não uma avaliação psicológica. Os testes de QI, QE, QC, etc. aqui apresentados NÃO estão validados psicometricamente (sem aferição numa amostra, sem fiabilidade ou validade demonstradas): as pontuações não são um QI «oficial» e não devem ser usadas para decisões escolares, de contratação, de diagnóstico ou de tratamento. Para uma avaliação real, consulte um psicólogo habilitado."},
+de:{disc_top:"Unterhaltung und Selbsterkundung, keine psychologische Diagnostik. Die IQ-, EQ-, CQ- und weiteren Tests hier sind NICHT psychometrisch validiert (keine Normierung an einer Stichprobe, keine nachgewiesene Reliabilität oder Validität): Die Werte sind kein „offizieller“ IQ und dürfen nicht für Schul-, Einstellungs-, Diagnose- oder Behandlungsentscheidungen verwendet werden. Für eine echte Testung wende dich an eine approbierte Psychologin oder einen Psychologen."},
+hu:{disc_top:"Szórakozás és önismeret, nem pszichológiai vizsgálat. Az itteni IQ-, EQ-, CQ- és más tesztek NEM pszichometriailag validáltak (nincs mintán végzett normálás, nincs igazolt megbízhatóság vagy érvényesség): a pontszámok nem „hivatalos” IQ-értékek, és nem használhatók iskolai, munkaerő-felvételi, diagnosztikai vagy kezelési döntésekhez. Valódi értékeléshez fordulj okleveles pszichológushoz."}};
+for(const l in XDISCTOP)Object.assign(I18N[l],XDISCTOP[l]);
 /* ===== v1.3: accesibilitate, verificări, formulări ===== */
 const X7={
 ro:{aria_lang:"Limba",aria_stats:"Cifre despre aplicație",g_answer:"Răspuns",aria_theme:"Temă",g_option:"Opțiunea",g_left:"stânga",g_right:"dreapta",r_short:"traseul adaptiv nu a atins 6 inversări: rezultat nesigur",
@@ -9063,7 +9073,7 @@ m_14:"Akadálymentesség. A szöveg kontrasztja mindkét témában megfelel a WC
 m_15:"Hangmagasság-sor. Szimulációban az adaptív sor nagyon finom küszöböknél gyakran nem éri el a 9 fordulópontot 45 próbán belül (a sorok 19%-a kb. 8 centnél, 41%-a kb. 4 centnél); a 6-nál kevesebb fordulóponttal záruló eredményeket jelöljük."}
 };
 for(const l in X7)Object.assign(I18N[l],X7[l]);
-const X8={
+const XDT={
 ro:{tt_rq:"Raționalitate: probleme cu răspuns intuitiv înșelător",ti_rq:"Rezolvă probleme în care răspunsul care vine primul în minte este de obicei greșit. 8 itemi, 60 s fiecare.",d_rq:"RQ — raționalitate",
 rq_1:"A și B costă împreună {x} ¤. A costă cu {d} ¤ mai mult decât B. Cât costă B (în ¤)?",
 rq_2:"Dacă {n} mașini fac {n} piese în {n} minute, în câte minute fac {m} mașini {m} piese?",
@@ -9137,7 +9147,7 @@ rq_6:"Egy autó {v1} km/h sebességgel megy egy városba, és ugyanazon az úton
 m_16:"Racionalitás. A tételek jól ismert CRT-szerű szerkezeteket követnek (két ár, gépek, tó…) új számokkal; ha már ismered őket, a pontszám felfújt, a normák pedig előzetesek.",
 r_restore:"Eredmények importálása exportból (a meglévőkkel összefésülve)",r_restore_ok:"{n} új próbálkozás hozzáadva"}
 };
-for(const l in X8)Object.assign(I18N[l],X8[l]);
+for(const l in XDT)Object.assign(I18N[l],XDT[l]);
 
 
 
@@ -9758,6 +9768,7 @@ function render(){
  app.append(el("nav",{class:"bar"},ext(LINKS.home,"chiuta.ro","home"),ext(LINKS.demo,t("nav_demo")),ext(LINKS.readme,t("nav_readme")),ext(LINKS.github,"GitHub"),el("span",{style:"flex:1"}),sel,th));
  const st=(b,l)=>el("div",{class:"stat"},el("b",{},String(b)),el("span",{},l));
  app.append(el("header",{class:"hero"},el("h1",{},"MENSURA"),el("p",{class:"sub"},t("sub")),
+  el("p",{class:"disc-top",role:"note",style:"margin:10px 0;padding:8px 12px;border-left:4px solid #e0a030;background:rgba(224,160,48,.14);font-size:.9rem;line-height:1.45"},t("disc_top")),
   el("div",{class:"badges"},el("span",{},"⚡ "+t("b_offline")),el("span",{},"📄 "+t("b_single")),el("span",{},"🔒 "+t("b_notel")),el("span",{class:"vpill"},"v"+VERSION+" · "+UPDATED)),
   el("div",{class:"stats",role:"group","aria-label":t("aria_stats"),tabindex:"0"},st(TESTS.length,t("s_tests")),st(DOMS.length,t("s_dom")),st(ATL.length,t("s_cons")),st(LANGS.length,t("s_langs")),st("0 B↑",t("s_sent")))));
  const tabs=el("div",{class:"tabs",role:"tablist"});
