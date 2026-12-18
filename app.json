@@ -17,8 +17,8 @@
   "storageKeys": [
     "mensura.v1"
   ],
-  "sizeBytes": 931077,
-  "sha256": "5970e3e972aa1587413c97cd7b4b7aa9d900f8872cb0444cb25aea10fff195a3",
+  "sizeBytes": 932692,
+  "sha256": "fff71947f503ce2d3133c89b349812b1ad614000008fb8c67ff9cc3897157d96",
   "csp": {
     "present": true,
     "directives": {
