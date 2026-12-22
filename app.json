@@ -17,14 +17,14 @@
   "storageKeys": [
     "mensura.v1"
   ],
-  "sizeBytes": 932692,
-  "sha256": "fff71947f503ce2d3133c89b349812b1ad614000008fb8c67ff9cc3897157d96",
+  "sizeBytes": 935130,
+  "sha256": "5650a731f503d0edff21d9e882d68675c360580dad53a4427adac94bd4ef8693",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "connect-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
